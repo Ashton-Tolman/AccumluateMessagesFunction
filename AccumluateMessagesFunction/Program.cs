@@ -9,7 +9,18 @@ namespace AccumluateMessagesFunction
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("Hello, World!");
+            string userInput = "";
+
+            do
+            {
+
+
+
+            } while (userInput == "q" && userInput == "Q");
+
+
+            //pause
+            Console.Read();
         }
     }
 }
