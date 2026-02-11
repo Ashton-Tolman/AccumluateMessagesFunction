@@ -1,7 +1,7 @@
 ﻿/* Ashton Tolman
  * Spring 2026
  * AccumulateMessagesFunction
- * https://github.com/Ashton-Tolman/FortuneCookie.git
+ * https://github.com/Ashton-Tolman/AccumluateMessagesFunction.git
  */
 namespace AccumluateMessagesFunction
 {
